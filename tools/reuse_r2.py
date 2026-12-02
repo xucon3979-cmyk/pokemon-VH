@@ -10,7 +10,10 @@ import struct
 import tempfile
 import unicodedata
 import zlib
-from extract import extract
+try:
+    from .extract import extract
+except ImportError:
+    from extract import extract
 
 TOKEN = re.compile(r"\\x[0-9A-Fa-f]{4}")
 def tokens(s):
@@ -73,12 +76,14 @@ def apply_bps(source, patch):
             if tp < 0 or tp >= len(target):
                 raise ValueError("Invalid TargetCopy")
             # Copy overlapping sequences in blocks; newly written bytes are readable.
-            left = count
-            while left:
-                n = min(left, len(target)-tp)
-                target.extend(target[tp:tp+n])
-                tp += n
-                left -= n
+            distance = len(target)-tp
+            if count <= distance:
+                target.extend(target[tp:tp+count])
+            else:
+                pattern = target[tp:]
+                repeats, remainder = divmod(count, distance)
+                target.extend(pattern * repeats + pattern[:remainder])
+            tp += count
     if len(target) != dst_size or zlib.crc32(target) != dst_crc:
         raise ValueError("Target size or checksum mismatch")
     return target
@@ -104,7 +109,7 @@ def verified_inventory(folder):
     return manifest
 
 # Presence of Vietnamese-specific characters is a candidate filter only.
-VI = re.compile(r"[ăâđêôơưĂÂĐÊÔƠƯÀ-Ỹà-ỹ]")
+VI = re.compile(r"[ăâđêôơưĂÂĐÊÔƠƯàáảãạằắẳẵặầấẩẫậèéẻẽẹềếểễệìíỉĩịòóỏõọồốổỗộờớởỡợùúủũụừứửữựỳýỷỹỵ]", re.I)
 def vietnamese(s):
     return bool(VI.search(TOKEN.sub("",s)))
 
