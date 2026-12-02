@@ -1,0 +1,50 @@
+{"id":"story:1:0:34","source_sha256":"076bea42c19dfd20efb77a6c86bd05acdc87f4b766abd331aa7d77725fb22e4e","vi":"Cậu có Mulch đúng không?\\xFFFECó bao nhiêu Mulch vậy?\\xF000\\xBE00\\x0000\\xFFFECho tôi xem được không?\\xF000\\xBE01\\x0000\\xFFFF","status":"draft"}
+{"id":"story:1:0:35","source_sha256":"88568f6cf35caed1675fb340a914262a792837b833f2d6126fa685431d670eda","vi":"Hít hà, hít hà... Mùi này...\\xFFFELà \\xF000\\x0109\\x0001\\x0000, đúng không?\\xF000\\xBE01\\x0000\\xFFFETôi trả chừng này cho số Mulch đó:\\xFFFE$\\xF000\\x0207\\x0001\\x0001. Cậu thấy sao?\\xFFFF","status":"draft"}
+{"id":"story:1:0:36","source_sha256":"9702b56a873c65b8b07eeb66599fb368cb3347ce76ecbbc72e666584227c544d","vi":"Đã giao \\xF000\\x0109\\x0001\\x0000\\xFFFEvà nhận được $\\xF000\\x0207\\x0001\\x0001!\\xFFFF","status":"draft"}
+{"id":"story:1:0:37","source_sha256":"5268470225a27fb0c7c4f603189a227272ebbfcd27ce29765533c96890eb0817","vi":"Hít hà, hít hà...\\xFFFEMulch này có mùi tuyệt vời!\\xF000\\xBE00\\x0000\\xFFFEThơm quá! Phấn khích quá!\\xFFFF","status":"draft"}
+{"id":"story:1:0:38","source_sha256":"f8447462d13bf8c97d4f2bcb2f49fcc94a79cb394d6a343cd00bfd93d433eedb","vi":"Hít hà, hít hà...\\xFFFEMùi này không đúng rồi!\\xF000\\xBE01\\x0000\\xFFFEKhông phải Mulch thì tôi không mua.\\xFFFEChẳng gì khiến tôi mê bằng Mulch!\\xFFFF","status":"draft"}
+{"id":"story:1:0:39","source_sha256":"380f9f562b6d5db3d95c29d51856ac03773a8061d17238fb9d0f10db47a20a69","vi":"Mulch rất quan trọng với đồng ruộng!\\xFFFENhờ Mulch, cây cối lớn nhanh lắm!\\xF000\\xBE01\\x0000\\xFFFENếu tìm được Mulch, dù chỉ một ít,\\xFFFEhãy mang cho tôi nhé!\\xFFFF","status":"draft"}
+{"id":"story:1:0:40","source_sha256":"71d24c93bc0f8f5614f7c1dad13b2cf8cf63077fa1fda165d1a9df2d73654d2d","vi":"Hít hà, hít hà...\\xFFFETôi chẳng ngửi thấy gì cả.\\xF000\\xBE01\\x0000\\xFFFECậu không có Mulch phải không?\\xFFFELần sau mang cho tôi nhé!\\xF000\\xBE00\\x0000\\xFFFEMang nhiều vào! Tôi cần nhiều Mulch lắm!\\xFFFF","status":"draft"}
+{"id":"story:2:0:0","source_sha256":"c9cc28d51e912bcecf14d14d2fe36cbbff1273aa61036cadc7bf32f474c79a28","vi":"\\xF000\\xBD02\\x0000NGƯỜI CHƠI: \\xF000\\x0100\\x0001\\x0000\\xFFFF","status":"draft"}
+{"id":"story:2:0:1","source_sha256":"5a2d837219bb2c61de95c8880963910c7040ca05d0100c02062728d5c02418ee","vi":"\\xF000\\xBD02\\x0000Giấy chứng nhận này xác nhận\\xFFFE\\xF000\\xBD02\\x0000bạn đã đạt thành tích xuất sắc\\xFFFE\\xF000\\xBD02\\x0000khi bắt được toàn bộ\\xFFFE\\xF000\\xBD02\\x0000Pokémon ở vùng Unova.\\xFFFF","status":"draft"}
+{"id":"story:2:0:2","source_sha256":"cf2336dc21a7dc9e664bf61ebed50a0931ff7a310864ae9b993cf8005a27920d","status":"keep"}
+{"id":"story:2:0:3","source_sha256":"fcdc529a68ad6f72a1e3ce186407e2b53049dceb32b2011e2060d28372308652","vi":"\\xF000\\xBD02\\x0000GAME FREAK\\xFFFE\\xF000\\xBD02\\x0000Toàn thể đội ngũ\\xFFFF","status":"draft"}
+{"id":"story:2:0:4","source_sha256":"7468524e8e54daaa5c53cffda63422eddfddb0e6354d7f463ae310f17ffbc70e","vi":"NGƯỜI CHƠI: \\xF000\\x0100\\x0001\\x0000\\xFFFF","status":"draft"}
+{"id":"story:2:0:5","source_sha256":"102a810fbf735381acb1b07f1f0ade9c80c9c6dbc6fd66b5383cd09f5d08c08d","vi":"\\xF000\\xBD03\\x0001\\x0000GAME FREAK\\xFFFE\\xF000\\xBD03\\x0001\\x0000Toàn thể đội ngũ\\xFFFF","status":"draft"}
+{"id":"story:2:0:6","source_sha256":"0913839aa2cc82374ef9a294840a4828feabd5dc7c5f7919023bb358bacae9de","vi":"Giấy chứng nhận này xác nhận\\xFFFEbạn đã hoàn thành xuất sắc\\xFFFEtoàn bộ\\xFFFENational Pokédex.\\xFFFF","status":"draft"}
+{"id":"story:3:0:0","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:1","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:2","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:3","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:4","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:5","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:6","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:7","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:8","source_sha256":"984bed39b59f50437b1011056179e30b2b1c55c10966154fe145f309b2140b34","vi":"Dave: Người có chí tiến thủ\\xFFFEluôn đạt được điều mình muốn!\\xF000\\xBE01\\x0000\\xFFFENếu muốn bắt Pokémon nào,\\xFFFEhãy kiên trì đến cùng!\\xF000\\xBE01\\x0000\\xFFFEHãy đạt mục tiêu bằng chính sức mình,\\xFFFEđàng hoàng và đến nơi đến chốn!\\xFFFF","status":"draft"}
+{"id":"story:3:0:9","source_sha256":"b33338d426ae9d46ce1e1bdcf203f37d7ed0c15721911c942f35a4a62f330cb7","vi":"Dave: Có một cửa hàng\\xFFFEdành cho những người tài giỏi.\\xF000\\xBE01\\x0000\\xFFFENghe nói gần đây họ\\xFFFEmới nhập thêm vật phẩm đấy.\\xFFFF","status":"draft"}
+{"id":"story:3:0:10","source_sha256":"1c1aa9ff6504b7ed0e7b1a3962021c3da192d73cd09405e94d2073fc1a919f5c","vi":"Dave: Trước đây có lắm tên côn đồ\\xFFFElảng vảng ở đây để kiếm tiền.\\xF000\\xBE00\\x0000\\xFFFETôi đã đuổi gần hết bọn chúng!\\xF000\\xBE01\\x0000\\xFFFEĐúng thế! Black City\\xFFFEyên bình được là nhờ tôi đấy!\\xFFFF","status":"draft"}
+{"id":"story:3:0:11","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:12","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:13","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:14","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:15","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:16","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:17","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:18","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:19","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:20","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:21","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:22","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:23","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:24","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:25","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:26","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:27","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:28","source_sha256":"bcc76e5f377eb6366015a329c47e65f0b8192f9be2360a0e011aeeb3c8eaa95a","vi":"Karenna: Nghe nói gần đây có nơi\\xFFFEcác cao thủ tụ tập luyện tập,\\xF000\\xBE00\\x0000\\xFFFEnên tôi mang Pokémon đến!\\xF000\\xBE01\\x0000\\xFFFECậu cũng là Huấn luyện viên nhỉ?\\xFFFECùng cổ vũ nhau nhé!\\xFFFF","status":"draft"}
+{"id":"story:3:0:29","source_sha256":"08c288c909e069e3de659e529281145052e7fca6799d2be62fc94e6677d16411","vi":"Karenna: Cậu là \\xF000\\x0100\\x0001\\x0000, phải không?\\xF000\\xBE01\\x0000\\xFFFENghe nói cậu đã vượt qua\\xFFFEnhiều tầng Black Tower rồi!\\xF000\\xBE00\\x0000\\xFFFETôi cũng không chịu thua đâu!\\xFFFF","status":"draft"}
+{"id":"story:3:0:30","source_sha256":"7bd564873bdaa89170bd464211715c8971384566623bf9569e1131a57bbed63d","vi":"Karenna: Chúc mừng cậu đã chinh phục\\xFFFEBlack Tower, \\xF000\\x0100\\x0001\\x0000!\\xF000\\xBE00\\x0000\\xFFFEMọi người đều đang nhắc đến cậu!\\xF000\\xBE01\\x0000\\xFFFENghe nói các cửa hàng còn có đồ mới\\xFFFEđể kỷ niệm chiến thắng của cậu!\\xFFFF","status":"draft"}
+{"id":"story:3:0:31","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:32","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:33","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:34","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
+{"id":"story:3:0:35","source_sha256":"f85cd336359301359d26a4a5d581940cedb29824e9997e7df355361bcd1ad5f2","status":"keep"}
