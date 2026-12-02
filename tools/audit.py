@@ -15,6 +15,7 @@ def tokens(s):
 def audit(folder):
     totals = {}
     issues = []
+    manifest = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
     for name in ("system", "story"):
         counts = Counter()
         totals[name] = counts
@@ -56,6 +57,11 @@ def audit(folder):
                 if status == "keep" and vi not in (None, source):
                     issues.append((id_, "keep has modified text"))
         counts["unreviewed"] = counts["pending"] + counts["draft"]
+        expected = manifest["archives"][name]
+        if expected.get("archive_error") or expected["bank_errors"] or expected["errors"]:
+            issues.append((name, "extraction incomplete"))
+        if counts["rows"] != expected["entries"] + expected["bank_errors"] or not counts["rows"]:
+            issues.append((name, "inventory count mismatch or empty archive"))
     return {"counts": totals, "issues": issues,
             "complete": not issues and all(v["unreviewed"] == 0 for v in totals.values())}
 
