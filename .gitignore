@@ -1,0 +1,12 @@
+*.nds
+*.sav
+*.dsv
+*.narc
+*.bps
+*.xdelta
+*.zip
+/work/
+/dumps/
+/roms/
+__pycache__/
+.venv/
