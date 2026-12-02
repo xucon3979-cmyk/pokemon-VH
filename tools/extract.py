@@ -45,7 +45,9 @@ def display(words):
     i = 0
     while i < len(words):
         c = words[i]
-        if c == 0xf000 and i + 2 < len(words):
+        if c == 0xf000:
+            if i + 2 >= len(words):
+                raise ValueError("truncated control header")
             end = i + 3 + words[i+2]
             if end > len(words):
                 raise ValueError("truncated control sequence")
@@ -72,7 +74,7 @@ def decode_bank(b):
         for i in range(count):
             p = start+4+8*i
             offset, n, flags = struct.unpack_from("<IHH", b, p)
-            if offset < 4+8*count or offset+2*n > size:
+            if not n or offset < 4+8*count or offset+2*n > size:
                 yield s, i, {"error": "invalid entry bounds"}
                 continue
             try:
